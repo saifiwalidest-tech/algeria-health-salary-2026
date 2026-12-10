@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محاكي راتب قطاع الصحة في الجزائر 2026 | طبيب عام، أخصائي، ممرض وشبه طبي</title>
+  <meta name="description" content="احسب الراتب الشهري الصافي وعلاوة تحسين الأداء لعمال قطاع الصحة في الجزائر 2026 (الطبيب العام، الطبيب المرجعي، الأخصائي، الممرض والشبه طبي) وفق القوانين الأساسية الجديدة 24-422." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">🩺</span>
+        <span>
+          <span data-i18n="brandTitle">محاكي راتب الصحة 2026</span>
+          <span class="brand-sub" data-i18n="brandSub">الجزائر — المرسوم 24-422 &bull; الجريدة الرسمية 86–87</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button id="lang-toggle" class="btn-ghost" type="button" aria-label="Switch Language">
+          🌐 <span id="lang-label">FR</span>
+        </button>
+        <button id="theme-toggle" class="btn-ghost" type="button" aria-label="Toggle Dark Mode">
+          🌙
+        </button>
+        <button id="print-btn" class="btn-ghost" type="button">
+          🖨️ <span data-i18n="btnPrint">طباعة</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <span data-i18n="bcHome">الرئيسية</span>
+          <span>/</span>
+          <span data-i18n="bcCalc">حاسبات الرواتب 2026</span>
+          <span>/</span>
+          <strong data-i18n="bcCurrent">محاكي راتب قطاع الصحة 2026</strong>
+        </div>
+
+        <div class="decree-badge">
+          <span>📜</span>
+          <span data-i18n="decreeBadge">الجريدة الرسمية العددان 86 و87 — المرسوم 24-422 (2025–2026)</span>
+        </div>
+
+        <h1 data-i18n="heroTitle">محاكي راتب قطاع الصحة في الجزائر 2026 (طبيب عام، أخصائي، ممرض وشبه طبي)</h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          احسب راتبك الشهري الصافي وعلاوة تحسين الأداء الفصلية بدقة باحتساب تعويض الإلزام، الدعم، التقنية، عدد المناوبات الاستشفائية الشهرية، منحة العدوى والخطر، واقتطاع CNAS 9% وضريبة IRG 2022.
+        </p>
+      </div>
+    </section>
+
+    <section class="sim-section" id="health-salary-sim">
+      <div class="container">
+        <div class="sim-grid">
+          <!-- Inputs Card -->
+          <div class="card">
+            <h2 class="card-title">⚙️ <span data-i18n="inputTitle">بيانات المسار المهني والتعويضات</span></h2>
+
+            <div class="form-group">
+              <label class="form-label" for="hlt-grade">
+                <span data-i18n="lblGrade">السلك والرتبة في قطاع الصحة (القوانين الأساسية 2025–2026)</span>
+              </label>
+              <select id="hlt-grade" class="form-select"></select>
+
+              <div class="grade-meta" aria-live="polite">
+                <div class="meta-chip">
+                  <small data-i18n="metaIdx">الرقم الاستدلالي</small>
+                  <strong id="meta-idx-val">737</strong>
+                </div>
+                <div class="meta-chip">
+                  <small data-i18n="metaPrime">التعويض النظامي</small>
+                  <strong id="meta-prime-val">100%</strong>
+                </div>
+                <div class="meta-chip">
+                  <small data-i18n="metaGuard">قيمة المناوبة</small>
+                  <strong id="meta-guard-val">3 200 دج</strong>
+                </div>
+                <div class="meta-chip">
+                  <small data-i18n="metaRend">المردودية</small>
+                  <strong id="meta-rend-val">35%</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="hlt-echelon">
+                  <span data-i18n="lblEchelon">الدرجة (الخبرة المهنية: 0 إلى 12)</span>
+                  <span class="label-pill" id="echelon-pill">+0%</span>
+                </label>
+                <select id="hlt-echelon" class="form-select"></select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="hlt-contagion">
+                  <span data-i18n="lblContagion">منحة العدوى والخطر</span>
+                </label>
+                <select id="hlt-contagion" class="form-select"></select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="hlt-guards">
+                <span data-i18n="lblGuards">عدد المناوبات الشهرية (0 إلى 10)</span>
+                <span class="label-pill" id="guards-pill">0</span>
+              </label>
+              <div class="range-wrap">
+                <input id="hlt-guards" class="range-slider" type="range" min="0" max="10" step="1" value="4" />
+                <div class="range-ticks">
+                  <span>0</span><span>2</span><span>4</span><span>6</span><span>8</span><span>10</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <span class="form-label" data-i18n="lblZone">المنطقة الجغرافية</span>
+              <div class="seg-control" role="group" aria-label="Zone">
+                <button type="button" class="seg-btn active" data-zone="north" id="zone-north" data-i18n="zoneNorth">الشمال والهضاب العليا</button>
+                <button type="button" class="seg-btn" data-zone="south" id="zone-south" data-i18n="zoneSouth">الجنوب الكبير (تخفيض IRG -50%)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Results Card -->
+          <div class="card">
+            <div class="result-hero">
+              <div class="result-hero-top">
+                <span data-i18n="resNetTitle">الراتب الشهري الصافي التقديري</span>
+                <span class="year-pill">2026</span>
+              </div>
+              <div class="net-amount" id="hlt-res-net">--</div>
+              <div class="rend-banner">
+                <span data-i18n="resRendTitle">علاوة تحسين الأداء الفصلية الصافية (كل 3 أشهر):</span>
+                <strong id="hlt-res-rend">--</strong>
+              </div>
+            </div>
+
+            <!-- Visual SVG Breakdown -->
+            <div class="breakdown-visual">
+              <div class="donut-wrap">
+                <svg viewBox="0 0 120 120" width="132" height="132" aria-hidden="true">
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="var(--border)" stroke-width="14"></circle>
+                  <circle id="seg-main" cx="60" cy="60" r="46" fill="none" stroke="#0d9488" stroke-width="14" stroke-dasharray="0 289" transform="rotate(-90 60 60)"></circle>
+                  <circle id="seg-primes" cx="60" cy="60" r="46" fill="none" stroke="#0284c7" stroke-width="14" stroke-dasharray="0 289" transform="rotate(-90 60 60)"></circle>
+                  <circle id="seg-guard" cx="60" cy="60" r="46" fill="none" stroke="#f59e0b" stroke-width="14" stroke-dasharray="0 289" transform="rotate(-90 60 60)"></circle>
+                </svg>
+                <div class="donut-center">
+                  <small data-i18n="chartGross">الأجر الخام</small>
+                  <strong id="hlt-res-gross-short">--</strong>
+                </div>
+              </div>
+              <div class="legend-list">
+                <div class="legend-item">
+                  <span><span class="legend-dot" style="background:#0d9488"></span><span data-i18n="legMain">الأجر الرئيسي</span></span>
+                  <strong id="leg-main-pct">--%</strong>
+                </div>
+                <div class="legend-item">
+                  <span><span class="legend-dot" style="background:#0284c7"></span><span data-i18n="legPrimes">التعويضات النظامية</span></span>
+                  <strong id="leg-primes-pct">--%</strong>
+                </div>
+                <div class="legend-item">
+                  <span><span class="legend-dot" style="background:#f59e0b"></span><span data-i18n="legGuard">المناوبات والخطر</span></span>
+                  <strong id="leg-guard-pct">--%</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Detailed Rows -->
+            <div class="breakdown-list">
+              <div class="b-row">
+                <span class="b-label" data-i18n="rowMain">الأجر الرئيسي (القاعدي + الخبرة)</span>
+                <span class="b-val" id="hlt-res-main">--</span>
+              </div>
+              <div class="b-row">
+                <span class="b-label" data-i18n="rowPrimes">التعويضات النظامية (الإلزام، الدعم، التقنية)</span>
+                <span class="b-val" id="hlt-res-primes">--</span>
+              </div>
+              <div class="b-row">
+                <span class="b-label" data-i18n="rowGuard">تعويض المناوبات + العدوى والخطر</span>
+                <span class="b-val" id="hlt-res-guard">--</span>
+              </div>
+              <div class="b-row total-row">
+                <span class="b-label" data-i18n="rowGross">الأجر الخام الإجمالي (Brut)</span>
+                <span class="b-val" id="hlt-res-gross">--</span>
+              </div>
+              <div class="b-row deduction">
+                <span class="b-label" data-i18n="rowCnas">اقتطاع الضمان الاجتماعي (CNAS 9%)</span>
+                <span class="b-val" id="hlt-res-cnas">--</span>
+              </div>
+              <div class="b-row deduction">
+                <span class="b-label" data-i18n="rowIrg">الضريبة على الدخل (IRG 2022)</span>
+                <span class="b-val" id="hlt-res-irg">--</span>
+              </div>
+            </div>
+
+            <div class="annual-strip">
+              <span data-i18n="annualLabel">إجمالي الدخل السنوي الصافي (12 شهراً + 4 علاوات أداء):</span>
+              <strong id="hlt-res-annual">--</strong>
+            </div>
+
+            <div class="result-actions">
+              <button type="button" id="copy-btn" class="btn-primary">
+                📋 <span data-i18n="btnCopy">نسخ الملخص</span>
+              </button>
+              <button type="button" id="pin-compare-btn" class="btn-ghost">
+                ⚖️ <span data-i18n="btnPin">تثبيت للمقارنة</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="section-block" id="compare-section">
+      <div class="container">
+        <div class="card">
+          <h2 class="card-title">⚖️ <span data-i18n="cmpTitle">المقارنة المباشرة بين وضعيتين (قبل / بعد الترقية أو المنطقة)</span></h2>
+          <div class="compare-card">
+            <div class="compare-box">
+              <div style="font-size:0.8rem;color:var(--text-subtle);font-weight:700;" data-i18n="cmpA">الوضعية المرجعية (المثبّتة)</div>
+              <div id="cmp-a-desc" style="font-weight:800;margin:4px 0 8px;">--</div>
+              <div style="font-size:1.35rem;font-weight:900;color:var(--text);" id="cmp-a-net">--</div>
+            </div>
+            <div class="compare-box">
+              <div style="font-size:0.8rem;color:var(--text-subtle);font-weight:700;" data-i18n="cmpB">الوضعية الحالية (المختارة الآن)</div>
+              <div id="cmp-b-desc" style="font-weight:800;margin:4px 0 8px;">--</div>
+              <div style="font-size:1.35rem;font-weight:900;color:var(--primary);" id="cmp-b-net">--</div>
+            </div>
+          </div>
+          <div class="compare-diff">
+            <span data-i18n="cmpDiffLabel">الفارق الشهري الصافي بين الوضعيتين:</span>
+            <strong id="cmp-diff-val" style="font-size:1.15rem;">--</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reference Tables & Legal Guide -->
+    <section class="section-block" id="reference-section">
+      <div class="container">
+        <div class="card">
+          <h2 class="card-title">📘 <span data-i18n="refTitle">المرجع القانوني، الجداول الاستدلالية وطريقة الحساب 2026</span></h2>
+          <div class="tabs-bar">
+            <button type="button" class="tab-btn active" data-tab="tab-grades" data-i18n="tabGrades">جدول الرتب والتعويضات</button>
+            <button type="button" class="tab-btn" data-tab="tab-irg" data-i18n="tabIrg">سلم ضريبة IRG 2022</button>
+            <button type="button" class="tab-btn" data-tab="tab-method" data-i18n="tabMethod">طريقة الحساب والمراسيم</button>
+          </div>
+
+          <div id="tab-grades" class="tab-panel">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-i18n="thGrade">الرتبة / السلك</th>
+                    <th data-i18n="thIdx">الرقم الاستدلالي</th>
+                    <th data-i18n="thBase">القاعدي (الدرجة 0)</th>
+                    <th data-i18n="thPrime">التعويض النظامي</th>
+                    <th data-i18n="thGuard">المناوبة</th>
+                    <th data-i18n="thRend">المردودية</th>
+                  </tr>
+                </thead>
+                <tbody id="grades-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="tab-irg" class="tab-panel hidden">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-i18n="thBracket">الشريحة الشهرية الخاضعة (دج)</th>
+                    <th data-i18n="thRate">النسبة المطبقة</th>
+                    <th data-i18n="thNotes">ملاحظات قانون المالية 2022</th>
+                  </tr>
+                </thead>
+                <tbody id="irg-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="tab-method" class="tab-panel hidden">
+            <div class="info-grid">
+              <div class="info-card">
+                <h3 data-i18n="infoParaTitle">السلك شبه الطبي (المرسوم 24-422)</h3>
+                <p data-i18n="infoParaDesc">
+                  تعويض الإلزام بنسبة 40% شهرياً، دعم النشاطات شبه الطبية (40% للأصناف ≤ 10 و50% للأصناف ≥ 12)، تعويض التقنية (10% للأصناف ≥ 12)، وعلاوة تحسين الأداء الفصلية بين 10% و35%.
+                </p>
+              </div>
+              <div class="info-card">
+                <h3 data-i18n="infoMedTitle">السلك الطبي (الأطباء العامون والأخصائيون)</h3>
+                <p data-i18n="infoMedDesc">
+                  تشمل الرتب المستحدثة رتبة الطبيب المرجعي ورتبة الأخصائي خارج الصنف المميز، مع تعويضات المناوبة الاستشفائية والعدوى والخطر وعلاوة تحسين الأداء الفصلية.
+                </p>
+              </div>
+            </div>
+            <div class="info-card" style="margin-top:16px;">
+              <h3 data-i18n="formulaTitle">معادلة الحساب المعتمدة (1 إلى 7)</h3>
+              <p data-i18n="formulaSteps">
+                1) الأجر القاعدي = الرقم الاستدلالي للرتبة (المراسيم التنفيذية 24-422 — الجريدة الرسمية 86 و87) × 45 دج.
+                2) الأجر الرئيسي = القاعدي × (1 + الدرجة × 5%).
+                3) التعويضات النظامية (الإلزام، الدعم، التقنية) = الأجر الرئيسي × نسبة السلك.
+                4) المناوبات والخطر = عدد المناوبات × قيمة المناوبة + منحة العدوى والخطر.
+                5) اقتطاع CNAS = 9% من الخام الخاضع.
+                6) ضريبة IRG وفق سلم DGI (قانون المالية 2022) على الراتب الخاضع مجبوراً لعشرة دنانير (−50% بالجنوب الكبير).
+                7) علاوة تحسين الأداء الفصلية = 3 × الأجر الرئيسي × النسبة − 9% CNAS − 10% IRG (5% بالجنوب).
+              </p>
+              <div class="gov-links">
+                <a class="gov-link" href="https://www.sante.gov.dz" target="_blank" rel="noopener noreferrer">sante.gov.dz ↗</a>
+                <a class="gov-link" href="https://www.joradp.dz" target="_blank" rel="noopener noreferrer">joradp.dz ↗</a>
+                <a class="gov-link" href="https://www.mfdgi.gov.dz" target="_blank" rel="noopener noreferrer">mfdgi.gov.dz ↗</a>
+                <a class="gov-link" href="https://www.cnas.dz" target="_blank" rel="noopener noreferrer">cnas.dz ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="disclaimer-box" data-i18n="disclaimer">
+            ⚠️ أداة محاكاة تقديرية مستقلة غير تابعة لأي وزارة أو جهة حكومية.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-block" id="faq-section">
+      <div class="container">
+        <div class="card">
+          <h2 class="card-title">❓ <span data-i18n="faqTitle">الأسئلة الشائعة حول رواتب قطاع الصحة 2026</span></h2>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footerText">محاكي راتب قطاع الصحة في الجزائر 2026 — مبني وفق المرسوم التنفيذي 24-422 وسلّم IRG 2022.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
